@@ -1,0 +1,115 @@
+
+/* CONFIGURAÇÕES GERAIS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #160d13, #351522, #552438);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* CARTÃO DE LOGIN */
+.login-container {
+    width: 100%;
+    max-width: 410px;
+    padding: 42px 35px;
+    background-color: #fffafa;
+    border-radius: 18px;
+    box-shadow: 0 18px 45px rgba(0, 0, 0, 0.4);
+}
+
+/* TÍTULO */
+.login-container h1 {
+    color: #512438;
+    font-size: 30px;
+    text-align: center;
+    margin-bottom: 12px;
+}
+
+/* TEXTO */
+.login-container p {
+    color: #82747a;
+    font-size: 14px;
+    text-align: center;
+    line-height: 1.6;
+    margin-bottom: 28px;
+}
+
+/* FORMULÁRIO */
+#formLogin {
+    display: flex;
+    flex-direction: column;
+}
+
+/* LABELS */
+#formLogin label {
+    color: #482333;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+/* CAMPOS */
+#formLogin input {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 22px;
+    border: 1px solid #ddcbd2;
+    border-radius: 9px;
+    background-color: #fff;
+    font-size: 15px;
+    outline: none;
+    transition: 0.3s;
+}
+
+#formLogin input:focus {
+    border-color: #873b5b;
+    box-shadow: 0 0 0 3px rgba(135, 59, 91, 0.13);
+}
+
+/* BOTÃO */
+#formLogin button {
+    padding: 14px;
+    margin-top: 5px;
+    border: none;
+    border-radius: 9px;
+    background: #692b45;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#formLogin button:hover {
+    background: #481b30;
+    transform: translateY(-2px);
+}
+
+/* MENSAGEM */
+#mensagem {
+    margin-top: 18px;
+    margin-bottom: 0;
+    color: #b52e48;
+    font-size: 14px;
+    text-align: center;
+}
+
+/* CELULAR */
+@media (max-width: 480px) {
+    .login-container {
+        padding: 32px 23px;
+    }
+
+    .login-container h1 {
+        font-size: 26px;
+    }
+}

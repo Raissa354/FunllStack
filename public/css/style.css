@@ -1,0 +1,366 @@
+
+/* ========================================
+   CONFIGURAÇÕES GERAIS
+======================================== */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --vermelho: #c62828;
+    --vermelho-escuro: #991b1b;
+    --vermelho-claro: #fff0f0;
+    --fundo: #fff7f6;
+    --branco: #ffffff;
+    --texto: #302626;
+    --cinza: #786c6c;
+    --borda: #f0dada;
+    --sombra: 0 8px 25px rgba(130, 30, 30, 0.08);
+}
+
+/* ========================================
+   CORPO DA PÁGINA
+======================================== */
+
+body {
+    min-height: 100vh;
+    padding: 40px 20px;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background:
+        radial-gradient(circle at top left, #ffe1e1 0, transparent 30%),
+        radial-gradient(circle at bottom right, #ffdede 0, transparent 28%),
+        var(--fundo);
+    color: var(--texto);
+}
+
+/* ========================================
+   CONTAINER PRINCIPAL
+======================================== */
+
+.container {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* ========================================
+   CABEÇALHO
+======================================== */
+
+header {
+    text-align: center;
+    margin-bottom: 35px;
+    animation: aparecer 0.7s ease;
+}
+
+header h1 {
+    color: var(--vermelho-escuro);
+    font-size: clamp(28px, 5vw, 38px);
+    font-weight: 800;
+    letter-spacing: -1px;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: var(--cinza);
+    font-size: 15px;
+}
+
+/* ========================================
+   CARDS
+======================================== */
+
+.card {
+    background: var(--branco);
+    padding: 28px;
+    margin-bottom: 25px;
+    border: 1px solid var(--borda);
+    border-radius: 16px;
+    box-shadow: var(--sombra);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    animation: aparecer 0.6s ease;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 30px rgba(130, 30, 30, 0.12);
+}
+
+.card h2 {
+    color: var(--vermelho-escuro);
+    font-size: 21px;
+    margin-bottom: 22px;
+}
+
+/* ========================================
+   FORMULÁRIO
+======================================== */
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+form label {
+    color: var(--texto);
+    font-size: 14px;
+    font-weight: 700;
+    margin-top: 5px;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 13px 15px;
+    border: 1px solid var(--borda);
+    border-radius: 9px;
+    background: #fffafa;
+    color: var(--texto);
+    font: inherit;
+    margin-bottom: 8px;
+    transition: all 0.25s ease;
+}
+
+input:hover,
+textarea:hover {
+    border-color: #e5a2a2;
+}
+
+input:focus,
+textarea:focus {
+    outline: none;
+    border-color: var(--vermelho);
+    background: var(--branco);
+    box-shadow: 0 0 0 4px rgba(198, 40, 40, 0.12);
+}
+
+/* ========================================
+   BOTÕES
+======================================== */
+
+.botoes {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 10px;
+}
+
+button {
+    border: none;
+    border-radius: 9px;
+    padding: 12px 19px;
+    background: var(--vermelho);
+    color: white;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition:
+        background 0.25s ease,
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+button:hover {
+    background: var(--vermelho-escuro);
+    transform: translateY(-3px);
+    box-shadow: 0 6px 14px rgba(198, 40, 40, 0.22);
+}
+
+button:active {
+    transform: scale(0.96);
+}
+
+button:focus-visible {
+    outline: 3px solid #f2a3a3;
+    outline-offset: 3px;
+}
+
+button.secundario {
+    background: #776565;
+}
+
+button.secundario:hover {
+    background: #574747;
+}
+
+button.excluir {
+    background: #b42318;
+}
+
+button.excluir:hover {
+    background: #861b13;
+}
+
+/* ========================================
+   LISTA DE PRODUTOS
+======================================== */
+
+#btnAtualizar {
+    margin-bottom: 5px;
+}
+
+/* ========================================
+   TABELA
+======================================== */
+
+.tabela-responsiva {
+    width: 100%;
+    overflow-x: auto;
+    background: var(--branco);
+    border-radius: 13px;
+    box-shadow: var(--sombra);
+    animation: aparecer 0.8s ease;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 600px;
+}
+
+th,
+td {
+    padding: 16px 14px;
+    border-bottom: 1px solid #f2e5e5;
+    text-align: left;
+}
+
+th {
+    background: var(--vermelho);
+    color: white;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+tbody tr {
+    transition: background 0.2s ease;
+}
+
+tbody tr:nth-child(even) {
+    background: #fff8f8;
+}
+
+tbody tr:hover {
+    background: #ffeaea;
+}
+
+tbody td {
+    font-size: 14px;
+    color: var(--texto);
+}
+
+/* ========================================
+   BOTÕES DE AÇÃO DA TABELA
+======================================== */
+
+.acoes {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.acoes button {
+    padding: 9px 12px;
+    font-size: 12px;
+}
+
+/* ========================================
+   MENSAGENS
+======================================== */
+
+#mensagem {
+    min-height: 25px;
+    margin: 12px 0;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.erro {
+    color: #c62828;
+}
+
+.sucesso {
+    color: #168044;
+}
+
+/* ========================================
+   ANIMAÇÕES
+======================================== */
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ========================================
+   RESPONSIVIDADE
+======================================== */
+
+@media (max-width: 650px) {
+
+    body {
+        padding: 22px 12px;
+    }
+
+    .card {
+        padding: 19px;
+    }
+
+    header h1 {
+        font-size: 27px;
+    }
+
+    header p {
+        font-size: 13px;
+    }
+
+    .botoes {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .botoes button {
+        width: 100%;
+    }
+
+    .acoes {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .acoes button {
+        width: 100%;
+    }
+
+    th,
+    td {
+        padding: 12px 9px;
+        font-size: 12px;
+    }
+}
+
+/* ========================================
+   ACESSIBILIDADE
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}
